@@ -1,14 +1,14 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "type": "pck_parts",
-  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.10.0.pck.part00.b64",
+  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.11.0.pck.part00.b64",
   "parts": [
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.10.0.pck.part00.b64"
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.11.0.pck.part00.b64"
   ],
-  "notes": "Cidade viva: empregos (taxista, mecanico, entrega expressa), eventos aleatorios (acidente, obras, perseguicao), NPCs com rotina e reacoes, transito que freia e buzina, policia tatica com 2a viatura e bloqueio, otimizacao de FPS. Patch leve.",
+  "notes": "Dia/noite completo com timecycle (amanhecer, por do sol, noite com janelas/postes/farois, lua e estrelas), clima (sol, nublado, chuva com asfalto molhado e pocas), aeroporto + fazenda novos no nordeste, aviao pilotavel, armas visiveis nas costas/coldre, primeira pessoa (C), NPCs com acessorios e caminhadas variadas, oficina com interior detalhado, mecanico e reparo. L avanca a hora, K troca o clima. Patch leve.",
   "min_version": "0.6.2",
-  "sha256": "b13c146480be81d48dcf0372b531b2293b44bcdd77cc20ab8e23af6ed0590a8b",
-  "size_bytes": 173836,
+  "sha256": "c2efb95d275707f6a02bf92e0e65dc8200a9202449178e1451df2c1d3d0e131e",
+  "size_bytes": 205048,
   "encoding": "base64-parts",
-  "part_size_bytes": 173836
+  "part_size_bytes": 205048
 }
