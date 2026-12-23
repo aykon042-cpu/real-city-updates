@@ -1,14 +1,14 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "type": "pck_parts",
-  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.11.0.pck.part00.b64",
+  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.12.0.pck.part00.b64",
   "parts": [
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.11.0.pck.part00.b64"
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.12.0.pck.part00.b64"
   ],
-  "notes": "Dia/noite completo com timecycle (amanhecer, por do sol, noite com janelas/postes/farois, lua e estrelas), clima (sol, nublado, chuva com asfalto molhado e pocas), aeroporto + fazenda novos no nordeste, aviao pilotavel, armas visiveis nas costas/coldre, primeira pessoa (C), NPCs com acessorios e caminhadas variadas, oficina com interior detalhado, mecanico e reparo. L avanca a hora, K troca o clima. Patch leve.",
+  "notes": "Helicoptero pilotavel no heliponto do aeroporto (CORRER sobe, PULO desce, Q/E gira), jet ski e barco de pesca na marina, nado e mergulho com oxigenio e perolas no fundo do mar, interiores entraveis com atendentes (loja de roupa, banco, delegacia, hospital), personalizacao de personagem e de carro mais profunda, fisica com aderencia/derrapagem/dano visual, escala FiveM (personagem 1,80m, portas 2,1m), PBR detalhado e sons novos. Patch leve.",
   "min_version": "0.6.2",
-  "sha256": "c2efb95d275707f6a02bf92e0e65dc8200a9202449178e1451df2c1d3d0e131e",
-  "size_bytes": 205048,
+  "sha256": "1c86db5f9b0608802c04c8b912e00b32c1653bf54380484c157c5bf86e2704e0",
+  "size_bytes": 368040,
   "encoding": "base64-parts",
-  "part_size_bytes": 205048
+  "part_size_bytes": 368040
 }
