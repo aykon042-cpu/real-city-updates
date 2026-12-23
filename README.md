@@ -1,5 +1,5 @@
-# Real City Updates
+# Real City — atualizações
 
-Manifesto e pacotes de atualizacao do Real City Godot.
+Manifesto e pacotes `.pck` em partes base64 para o atualizador dentro do jogo.
 
-Versao atual: **0.8.0** — visual renovado (patch leve).
+Versão atual: **0.16.0 — FUGA TOTAL** (5★, helicóptero policial, medidor de despiste e combos).
