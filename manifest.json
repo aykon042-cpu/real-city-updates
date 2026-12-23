@@ -1,14 +1,14 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "type": "pck_parts",
-  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.8.0.pck.part00.b64",
+  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.9.0.pck.part00.b64",
   "parts": [
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.8.0.pck.part00.b64"
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.9.0.pck.part00.b64"
   ],
-  "notes": "Visual renovado: personagens, carros com suspensao, cidade/vegetacao/fachadas, iluminacao e HUD/menu acabados. Patch leve de 158 KB.",
+  "notes": "Cidade procedural: telhados com caixa d'agua/AC/antena/recuo, faixas de pedestres, hidrantes, lixeiras, bancos e NPCs com altura/porte variados. Patch leve.",
   "min_version": "0.6.2",
-  "sha256": "13bcde4c20862026ecc230650c34c3ffb9a420a0de9af7d04af95d966ccb312d",
-  "size_bytes": 160924,
+  "sha256": "62dcb474c25cc0b2efe35b16efb69d658734dbb4defa7aff674d2c890797a9cf",
+  "size_bytes": 162796,
   "encoding": "base64-parts",
-  "part_size_bytes": 160924
+  "part_size_bytes": 162796
 }
