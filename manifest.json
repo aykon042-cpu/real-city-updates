@@ -1,14 +1,14 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "type": "pck_parts",
-  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.12.0.pck.part00.b64",
+  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.13.0.pck.part00.b64",
   "parts": [
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.12.0.pck.part00.b64"
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.13.0.pck.part00.b64"
   ],
-  "notes": "Helicoptero pilotavel no heliponto do aeroporto (CORRER sobe, PULO desce, Q/E gira), jet ski e barco de pesca na marina, nado e mergulho com oxigenio e perolas no fundo do mar, interiores entraveis com atendentes (loja de roupa, banco, delegacia, hospital), personalizacao de personagem e de carro mais profunda, fisica com aderencia/derrapagem/dano visual, escala FiveM (personagem 1,80m, portas 2,1m), PBR detalhado e sons novos. Patch leve.",
+  "notes": "GRAFICO REALISTA: preset Realista novo padrao (PBR fotografico CC0, fachadas 512x1024 com vidro reflexivo, ceu HDRI Golden Bay, agua com glitter do sol, vegetacao densa, carros clearcoat, ACES+glow+vinheta/grao, resolucao dinamica ~50 FPS no S20 FE). Historia cap. 6-9 com cutscenes, celular com apps (banco/mapa/contatos/empregos), inventario com peso, propriedades com renda, gangues/territorios e corrida com apostas. Patch leve.",
   "min_version": "0.6.2",
-  "sha256": "1c86db5f9b0608802c04c8b912e00b32c1653bf54380484c157c5bf86e2704e0",
-  "size_bytes": 368040,
+  "sha256": "340c3efb4a273e0089e8160ae83cb45855d736633abcaa446dd421e159bed852",
+  "size_bytes": 2525572,
   "encoding": "base64-parts",
-  "part_size_bytes": 368040
+  "part_size_bytes": 2525572
 }
