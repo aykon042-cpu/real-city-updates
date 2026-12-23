@@ -17,8 +17,8 @@
   ],
   "notes": "CORRECAO CRITICA: atualizacao agora fica permanente ao reabrir o jogo, preset dinamico mirando 60 FPS (Ultra nao trava mais em 30), versao visivel no HUD, personagem realista no spawn e terreo comercial detalhado na orla.",
   "min_version": "0.6.2",
-  "sha256": "3a6bb954b16674f6fefd16201e5fdf245116472fe560d26e5584c493e3ea3ffd",
-  "size_bytes": 21277532,
+  "sha256": "7323958809dd5c07b85a5e0034190616903fd5dc3f380a46d55d145983e72c71",
+  "size_bytes": 21277708,
   "encoding": "base64-parts",
   "part_size_bytes": 2000000
 }
