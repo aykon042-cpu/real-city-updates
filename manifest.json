@@ -1,21 +1,22 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.2",
   "type": "pck_parts",
-  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part00.b64",
+  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part00.b64",
   "parts": [
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part00.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part01.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part02.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part03.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part04.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part05.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part06.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.0.pck.part07.b64"
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part00.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part01.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part02.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part03.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part04.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part05.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part06.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part07.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.6.2.pck.part08.b64"
   ],
-  "notes": "Editor de mapa, mobilador/DeX completos, presets gráficos com resolução dinâmica e FPS, clareiras no cassino/estande/oficina.",
-  "min_version": "0.4.0",
-  "sha256": "1c34643aeeac9184c801fc24948423b408e1bfe0e4591b3e2ea4408bbd5dacbb",
-  "size_bytes": 24276192,
+  "notes": "Festival da Orla: ache as 8 estrelas-do-mar (+$150 cada, bônus $1.000). Menu e cores mais vivos, iluminação mais quente e otimização.",
+  "min_version": "0.6.1",
+  "sha256": "ba906311d693bf7348f021a49ade5c2ee10889cf3f9a5139cc625a9a7c2dc3b9",
+  "size_bytes": 24284164,
   "encoding": "base64-parts",
-  "part_size_bytes": 3145728
+  "part_size_bytes": 3000000
 }
