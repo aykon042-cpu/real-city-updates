@@ -1,14 +1,20 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "type": "pck_parts",
-  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.13.0.pck.part00.b64",
+  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part00.b64",
   "parts": [
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.13.0.pck.part00.b64"
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part00.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part01.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part02.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part03.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part04.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part05.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part06.b64"
   ],
-  "notes": "GRAFICO REALISTA: preset Realista novo padrao (PBR fotografico CC0, fachadas 512x1024 com vidro reflexivo, ceu HDRI Golden Bay, agua com glitter do sol, vegetacao densa, carros clearcoat, ACES+glow+vinheta/grao, resolucao dinamica ~50 FPS no S20 FE). Historia cap. 6-9 com cutscenes, celular com apps (banco/mapa/contatos/empregos), inventario com peso, propriedades com renda, gangues/territorios e corrida com apostas. Patch leve.",
+  "notes": "MODELOS REALISTAS PRONTOS (CC0): personagens humanos rigados Grab3D (Rafa/Lia/mecanico, 36 mil tris, walk/run, LOD 45 m), carros Mint Grand Tourer e SUV Coupe texturizados com rodas separadas, bloco urbano e casa de praia Grab3D, props Poly Haven (poste/banco/hidrante/lixeira) na orla. Preset Realista mirando 60 FPS (medido no S20 FE no Ultra): MSAA 4x, sombras 340 m, LOD generoso.",
   "min_version": "0.6.2",
-  "sha256": "340c3efb4a273e0089e8160ae83cb45855d736633abcaa446dd421e159bed852",
-  "size_bytes": 2525572,
+  "sha256": "04bfa63c175645bab857844e56767115eb1e9937a21112715f197fdf1b33c311",
+  "size_bytes": 13791848,
   "encoding": "base64-parts",
-  "part_size_bytes": 2525572
+  "part_size_bytes": 2100000
 }
