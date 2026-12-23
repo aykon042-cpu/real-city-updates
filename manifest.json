@@ -1,20 +1,24 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "type": "pck_parts",
-  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part00.b64",
+  "url": "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part00.b64",
   "parts": [
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part00.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part01.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part02.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part03.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part04.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part05.b64",
-    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.14.0.pck.part06.b64"
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part00.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part01.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part02.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part03.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part04.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part05.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part06.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part07.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part08.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part09.b64",
+    "https://raw.githubusercontent.com/aykon042-cpu/real-city-updates/main/parts/real-city-0.15.0.pck.part10.b64"
   ],
-  "notes": "MODELOS REALISTAS PRONTOS (CC0): personagens humanos rigados Grab3D (Rafa/Lia/mecanico, 36 mil tris, walk/run, LOD 45 m), carros Mint Grand Tourer e SUV Coupe texturizados com rodas separadas, bloco urbano e casa de praia Grab3D, props Poly Haven (poste/banco/hidrante/lixeira) na orla. Preset Realista mirando 60 FPS (medido no S20 FE no Ultra): MSAA 4x, sombras 340 m, LOD generoso.",
+  "notes": "NEON DA ORLA + MECANICA SAN ANDREAS: letreiros neon nos hoteis, faixa neon no calcadao, fogos a noite, farol com feixe giratorio, dirigivel, gaivotas, letras no morro, rampas de stunt, props CC0 novos. Dirigir com torque/drift que paga bonus, camera que antecipa, pulo/vault, tiro com recoil e hitmarker, policia justa. Sprint GTA V original, sem asset da Rockstar.",
   "min_version": "0.6.2",
-  "sha256": "04bfa63c175645bab857844e56767115eb1e9937a21112715f197fdf1b33c311",
-  "size_bytes": 13791848,
+  "sha256": "260f91b744069954259bda690f46c73bf8ac1aaeea1fcfd0c73b21a04cd75165",
+  "size_bytes": 21204436,
   "encoding": "base64-parts",
-  "part_size_bytes": 2100000
+  "part_size_bytes": 2050000
 }
