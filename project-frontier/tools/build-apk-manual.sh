@@ -17,7 +17,7 @@ cat > $WORK/AndroidManifest.xml <<'XML'
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.frontier.project"
-    android:versionCode="10" android:versionName="1.0.0"
+    android:versionCode="12" android:versionName="1.2.0"
     android:installLocation="preferExternal">
   <uses-sdk android:minSdkVersion="25" android:targetSdkVersion="35" />
   <uses-permission android:name="android.permission.INTERNET" />

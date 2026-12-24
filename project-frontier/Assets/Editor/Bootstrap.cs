@@ -221,7 +221,7 @@ public static class Bootstrap
             }
             else
             {
-                float h = 18f + ((bx * 31 + bz * 17) % 4) * 9f;
+                float h = 18f + (((bx * 31 + bz * 17) % 4 + 4) % 4) * 9f;
                 var tint = Color.HSVToRGB(0.05f + ((bx + bz + 8) % 6) * 0.035f, 0.28f, 0.96f);
                 Box("Tower" + bx + "_" + bz, new Vector3(x, h / 2f, z), new Vector3(20f, h, 18f),
                     Pbr("facade_real_" + ((bx + bz + 8) % 4), tint, 2.6f, 0.35f), yawB, city);
