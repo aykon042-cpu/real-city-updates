@@ -1,0 +1,11 @@
+# Roadmap — PROJECT FRONTIER
+- [x] Fundação Unity URP, cena Frontier County, personagem/câmera
+- [x] Veículo WheelCollider, entrar/sair, HUD/minimapa/menu, touch
+- [x] Regiões: metrópole, subúrbios, fazenda, montanhas, industrial
+- [x] NPCs com rotina, trânsito, polícia, animais
+- [x] Missões Cap. 1-3, economia, procurado/despiste, salvamento JSON
+- [x] Ciclo dia/noite, clima (chuva/neblina)
+- [ ] Combate completo, interiores entráveis, propriedades
+- [ ] História expandida, eventos aleatórios, empregos
+- [ ] Áudio espacial completo, animações avançadas (IK/blend trees)
+- [ ] Streaming de regiões, presets gráficos completos, testes automatizados
