@@ -1,19 +1,18 @@
-# Real City — análise de recuperação (ARM64/Android)
+# Recuperação e adaptação — Real City
 
-Esta pasta documenta artefatos extraídos do APK de referência para análise técnica.
-Ela **não contém uma implementação pronta para execução** e não altera os pacotes PCK usados pelo atualizador.
+## Objetivo
 
-## Artefatos recuperados
+Registrar os artefatos obtidos por análise estática do APK Android anterior e mapear, sem substituir arquivos existentes, os comportamentos que podem ser reimplementados no projeto atual do repositório.
 
-- Desassemblagens AArch64 de funções selecionadas da biblioteca nativa `libmain.so`.
-- Índice de símbolos C++ exportados e agrupados por namespace.
-- Assinaturas e metadados de métodos encontrados no DEX Android.
-- Relatórios de análise estática.
+## Projeto-alvo encontrado
 
-## Funções nativas identificadas
+O código-fonte editável presente neste repositório é `project-frontier`, um projeto Unity 6 LTS + URP em C#. O APK Godot analisado anteriormente contém bytecode `.gdc` compilado, mas não contém o projeto-fonte Godot. Portanto, os artefatos do APK não podem ser copiados diretamente para este projeto Unity.
+
+## Símbolos identificados no binário nativo anterior
 
 - `re::mundo::Cena::desenharMundo`
-- `re::telas::Mapa::rotaGps` e `rota3d`
+- `re::telas::Mapa::rotaGps`
+- `re::telas::Mapa::rota3d`
 - `re::veiculo::Veiculo::repousar`
 - `re::veiculo::Roda::aderencia`
 - `re::personagem::Personagem::matrizDoCorpo`
@@ -22,17 +21,43 @@ Ela **não contém uma implementação pronta para execução** e não altera os
 - `re::base::chavePlaca`
 - `re::telas::Configuracoes::modoSeguro`
 
-## Compatibilidade e estado
+Os nomes acima são símbolos encontrados, não implementações-fonte recuperadas. A semântica exata de cada rotina não pode ser garantida apenas pelo nome.
 
-O repositório contém atualizações PCK e também a pasta `project-frontier`, identificada como projeto Unity/C#. Os artefatos recuperados vêm de uma biblioteca Android nativa ARM64 e de DEX. Não são scripts Godot `.gd`, cenas `.tscn`, nem código C# compilável.
+## Mapeamento para os sistemas atuais
 
-Por isso, não foram ligados ao carregamento do jogo: fazê-lo sem reconstruir as interfaces, dependências e estruturas de dados causaria falhas. Nenhum PCK, manifesto ou arquivo de atualização foi substituído.
+| Comportamento indicado pelo símbolo | Código atual relacionado | Situação |
+|---|---|---|
+| Mundo/cena | `Assets/Scripts/FrontierWorld.cs` e `Assets/Editor/Bootstrap.cs` | Mundo já é construído proceduralmente; não substituir. |
+| GPS/rota | `Assets/Scripts/FrontierUi.cs` | Já possui mapa, destino e rota esquemática pelas vias principais. |
+| Física/aderência de veículo | `Assets/Scripts/CarController.cs` e `FrontierVehicles.cs` | Já possui WheelColliders, curvas de fricção, torque e freio. |
+| Corpo/personagem | `PlayerController.cs` e `FrontierAnimation.cs` | Movimento e animação procedural já existem. |
+| Rede/entrada | Nenhuma implementação de rede equivalente confirmada na inspeção | Não integrar sem protocolo e contrato de dados. |
+| Áudio/voz | `FrontierAudio.cs` | Áudio local existe; VoIP não foi confirmado. |
+| Chave/placa | Nenhuma implementação equivalente confirmada | Exige especificação funcional antes de implementar. |
+| Configuração/modo seguro | `FrontierUi.cs` e sistemas de configuração existentes | Não foi identificada equivalência exata para o símbolo nativo. |
 
-## Próxima etapa técnica
+## Regras de integração
 
-1. Confirmar qual projeto é o runtime ativo (PCK/Godot ou Unity/C#).
-2. Descompilar e validar os métodos DEX com ferramenta compatível.
-3. Converter as rotinas nativas selecionadas em implementações limpas, com testes e contratos equivalentes.
-4. Integrar cada implementação na engine real e executar build/QA antes de publicar uma atualização PCK.
+1. Preservar a API pública existente de `CarController` e os contratos usados por `FrontierVehicles`, HUD e economia.
+2. Não alterar os arquivos PCK nem o manifesto de atualizações durante esta adaptação.
+3. Não tratar assembly ARM64, DEX ou bytecode Godot como código C# executável.
+4. Reimplementar somente comportamentos cuja função possa ser definida e testada no projeto Unity.
+5. Não declarar compatibilidade ou build concluído sem executar Unity 6000.3.31f1 e validar a exportação Android.
 
-**Status:** documentação de recuperação adicionada em branch separada; integração funcional ainda não realizada.
+## Próximas implementações necessárias
+
+- Revisar a rota GPS existente e validar o cálculo de caminho nas vias reais do mapa.
+- Testar a física de aderência e repouso nos veículos existentes, sem duplicar o controlador.
+- Definir contratos de rede/VoIP antes de criar qualquer transporte ou protocolo.
+- Definir o comportamento esperado de chave/placa e modo seguro antes de codificar.
+
+## Estado
+
+- [x] Repositório e branch de trabalho identificados.
+- [x] Projeto Unity editável identificado.
+- [x] Símbolos nativos registrados.
+- [x] Sistemas atuais relacionados mapeados por inspeção dos arquivos C#.
+- [ ] Port de comportamento nativo implementado e validado.
+- [ ] Build Android executado e testado.
+
+Este documento é uma análise de compatibilidade e um mapa de integração; não afirma que os métodos nativos originais foram recuperados como código-fonte.
