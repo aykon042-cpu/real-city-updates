@@ -128,7 +128,6 @@ public class CarController : MonoBehaviour
     {
         EnsureWheels();
         if (!wheelsReady) return;
-        UpdateSurfaceGrip();
         float dt = Time.fixedDeltaTime;
         Vector3 vel = rb.linearVelocity;
         float fwdSpeed = Vector3.Dot(vel, transform.forward);   // m/s, sinal importa
@@ -145,6 +144,7 @@ public class CarController : MonoBehaviour
             steerIn = Mathf.Clamp(Input.GetAxis("Horizontal") + TouchInput.Steer, -1f, 1f);
             HandbrakeOn = Input.GetKey(KeyCode.Space) || TouchInput.Handbrake;
         }
+        UpdateSurfaceGrip();
         // Pedal: ataque com peso, soltura rápida. Volante: entra mais devagar
         // em velocidade, volta rápido (contra-esterço utilizável).
         float pedalRate = Mathf.Abs(throttleIn) > Mathf.Abs(throttleSmooth) ? 3.2f : 7f;
