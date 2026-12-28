@@ -54,7 +54,7 @@ public sealed class NexusDebugMenu : MonoBehaviour
         if (menuOpen)
             window = GUI.Window(82421, window, DrawWindow, "NEXUS DEBUG");
 
-        if (espEnabled) DrawNpcEsp(game.player);
+        if (espEnabled && Event.current.type == EventType.Repaint) DrawNpcEsp(game.player, scale);
         GUI.matrix = old;
     }
 
@@ -72,7 +72,7 @@ public sealed class NexusDebugMenu : MonoBehaviour
         GUI.DragWindow(new Rect(0f, 0f, 10000f, 24f));
     }
 
-    void DrawNpcEsp(Transform localPlayer)
+    void DrawNpcEsp(Transform localPlayer, float scale)
     {
         Camera cam = Camera.main;
         if (cam == null) return;
@@ -109,8 +109,9 @@ public sealed class NexusDebugMenu : MonoBehaviour
                 Vector3 p = cam.WorldToScreenPoint(corners[c]);
                 if (p.z <= 0f) continue;
                 visible = true;
-                float sy = Screen.height - p.y;
-                minX = Mathf.Min(minX, p.x); maxX = Mathf.Max(maxX, p.x);
+                float sx = p.x / scale;
+                float sy = (Screen.height - p.y) / scale;
+                minX = Mathf.Min(minX, sx); maxX = Mathf.Max(maxX, sx);
                 minY = Mathf.Min(minY, sy); maxY = Mathf.Max(maxY, sy);
             }
             if (!visible) continue;
