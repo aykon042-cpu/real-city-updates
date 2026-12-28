@@ -41,6 +41,8 @@ public class CarController : MonoBehaviour
     float upsideDownTime;
     bool wheelsReady;
     bool handbrakeApplied;  // fricção traseira já reduzida?
+    bool rainStateKnown;
+    bool lastRainState;
     float wheelbase = 2.9f, track = 1.65f, wheelRadius = 0.34f;
     float baseSideFront = 1.30f, baseSideRear = 1.12f, baseFwd = 1.20f;
     static bool substepsSet;
@@ -99,10 +101,34 @@ public class CarController : MonoBehaviour
         col.forwardFriction = fwd;
     }
 
+    // Aderência dinâmica: a chuva reduz o grip sem alterar os valores-base.
+    // Reaplica somente quando o clima ou o freio de mão muda.
+    void UpdateSurfaceGrip()
+    {
+        bool raining = FrontierGame.I != null && FrontierGame.I.raining;
+        if (rainStateKnown && raining == lastRainState && HandbrakeOn == handbrakeApplied)
+            return;
+
+        rainStateKnown = true;
+        lastRainState = raining;
+        handbrakeApplied = HandbrakeOn;
+
+        float wetSide = raining ? 0.82f : 1f;
+        float wetForward = raining ? 0.90f : 1f;
+        float rearSide = HandbrakeOn ? 0.42f : 1f;
+        float rearForward = HandbrakeOn ? 0.65f : 1f;
+
+        ApplyFriction(fl, baseSideFront * wetSide, baseFwd * wetForward);
+        ApplyFriction(fr, baseSideFront * wetSide, baseFwd * wetForward);
+        ApplyFriction(rl, baseSideRear * wetSide * rearSide, baseFwd * wetForward * rearForward);
+        ApplyFriction(rr, baseSideRear * wetSide * rearSide, baseFwd * wetForward * rearForward);
+    }
+
     void FixedUpdate()
     {
         EnsureWheels();
         if (!wheelsReady) return;
+        UpdateSurfaceGrip();
         float dt = Time.fixedDeltaTime;
         Vector3 vel = rb.linearVelocity;
         float fwdSpeed = Vector3.Dot(vel, transform.forward);   // m/s, sinal importa
@@ -188,17 +214,6 @@ public class CarController : MonoBehaviour
         fr.brakeTorque = AbsBrake(fr, brakeFront, speed);
         rl.brakeTorque = HandbrakeOn ? brakeRear : AbsBrake(rl, brakeRear, speed);
         rr.brakeTorque = HandbrakeOn ? brakeRear : AbsBrake(rr, brakeRear, speed);
-
-        // Freio de mão derruba a aderência lateral traseira (drift), e
-        // restaura ao soltar — sem isso ele só para o carro reto.
-        if (HandbrakeOn != handbrakeApplied)
-        {
-            handbrakeApplied = HandbrakeOn;
-            float side = HandbrakeOn ? baseSideRear * 0.42f : baseSideRear;
-            float fwd = HandbrakeOn ? baseFwd * 0.65f : baseFwd;
-            ApplyFriction(rl, side, fwd);
-            ApplyFriction(rr, side, fwd);
-        }
 
         if (grounded > 0)
         {
