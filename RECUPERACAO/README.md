@@ -29,7 +29,7 @@ Os nomes acima são símbolos encontrados, não implementações-fonte recuperad
 |---|---|---|
 | Mundo/cena | `Assets/Scripts/FrontierWorld.cs` e `Assets/Editor/Bootstrap.cs` | Mundo já é construído proceduralmente; não substituir. |
 | GPS/rota | `Assets/Scripts/FrontierUi.cs` | Já possui mapa, destino e rota esquemática pelas vias principais. |
-| Física/aderência de veículo | `Assets/Scripts/CarController.cs` e `FrontierVehicles.cs` | Já possui WheelColliders, curvas de fricção, torque e freio. |
+| Física/aderência de veículo | `Assets/Scripts/CarController.cs` e `FrontierVehicles.cs` | Implementada aderência dinâmica: chuva reduz grip lateral/longitudinal; freio de mão reduz grip traseiro; restauração quando o estado muda. |
 | Corpo/personagem | `PlayerController.cs` e `FrontierAnimation.cs` | Movimento e animação procedural já existem. |
 | Rede/entrada | Nenhuma implementação de rede equivalente confirmada na inspeção | Não integrar sem protocolo e contrato de dados. |
 | Áudio/voz | `FrontierAudio.cs` | Áudio local existe; VoIP não foi confirmado. |
@@ -57,7 +57,15 @@ Os nomes acima são símbolos encontrados, não implementações-fonte recuperad
 - [x] Projeto Unity editável identificado.
 - [x] Símbolos nativos registrados.
 - [x] Sistemas atuais relacionados mapeados por inspeção dos arquivos C#.
-- [ ] Port de comportamento nativo implementado e validado.
-- [ ] Build Android executado e testado.
+- [x] Reimplementação independente de comportamento de aderência: grip dependente da chuva e do freio de mão em `CarController.cs`.
+- [ ] Build Unity/Android executado.
+- [ ] Testes em jogo (pista seca/molhada, drift, troca de clima) executados.
 
 Este documento é uma análise de compatibilidade e um mapa de integração; não afirma que os métodos nativos originais foram recuperados como código-fonte.
+
+
+## Implementação desta branch
+
+A alteração em `project-frontier/Assets/Scripts/CarController.cs` adiciona `UpdateSurfaceGrip()`. Ela usa `FrontierGame.I.raining` como estado climático e mantém os valores-base de cada veículo. Na chuva, a rigidez lateral é multiplicada por 0,82 e a longitudinal por 0,90. O freio de mão aplica os fatores traseiros existentes (0,42 lateral e 0,65 longitudinal) sem perder o fator de chuva. A função reaplica os valores apenas quando chuva ou freio de mão mudam.
+
+Esta implementação é uma reimplementação independente inspirada no comportamento geral sugerido pelo símbolo `re::veiculo::Roda::aderencia`; não é código original recuperado do APK. Ainda requer compilação no Unity e validação em dispositivo.
